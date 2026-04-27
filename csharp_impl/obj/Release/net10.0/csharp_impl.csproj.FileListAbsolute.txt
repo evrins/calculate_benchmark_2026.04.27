@@ -1,0 +1,14 @@
+/Users/evrins/workspace/calcul_bench/csharp_impl/bin/Release/net10.0/csharp_impl
+/Users/evrins/workspace/calcul_bench/csharp_impl/bin/Release/net10.0/csharp_impl.deps.json
+/Users/evrins/workspace/calcul_bench/csharp_impl/bin/Release/net10.0/csharp_impl.runtimeconfig.json
+/Users/evrins/workspace/calcul_bench/csharp_impl/bin/Release/net10.0/csharp_impl.dll
+/Users/evrins/workspace/calcul_bench/csharp_impl/bin/Release/net10.0/csharp_impl.pdb
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.AssemblyInfoInputs.cache
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.AssemblyInfo.cs
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.csproj.CoreCompileInputs.cache
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.dll
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/refint/csharp_impl.dll
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.pdb
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/csharp_impl.genruntimeconfig.cache
+/Users/evrins/workspace/calcul_bench/csharp_impl/obj/Release/net10.0/ref/csharp_impl.dll

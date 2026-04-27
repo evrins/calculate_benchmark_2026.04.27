@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#1f2937}.title{font-size:30px;font-weight:700}.subtitle{font-size:15px;fill:#6b7280}.axis{stroke:#374151;stroke-width:1.3}.grid{stroke:#e5e7eb;stroke-width:1}.tick{font-size:13px;fill:#4b5563}.label{font-size:13px;fill:#374151}.value{font-size:12px;font-weight:600;fill:#111827}</style>
+<text class="title" x="600.0" y="38" text-anchor="middle">Benchmark Duration by Implementation</text>
+<text class="subtitle" x="600.0" y="62" text-anchor="middle">Source: data.csv | Time in seconds, lower is faster</text>
+<line class="grid" x1="92" y1="610.00" x2="1152" y2="610.00"/>
+<text class="tick" x="80" y="614.00" text-anchor="end">0.0</text>
+<line class="grid" x1="92" y1="504.40" x2="1152" y2="504.40"/>
+<text class="tick" x="80" y="508.40" text-anchor="end">2.9</text>
+<line class="grid" x1="92" y1="398.80" x2="1152" y2="398.80"/>
+<text class="tick" x="80" y="402.80" text-anchor="end">5.8</text>
+<line class="grid" x1="92" y1="293.20" x2="1152" y2="293.20"/>
+<text class="tick" x="80" y="297.20" text-anchor="end">8.7</text>
+<line class="grid" x1="92" y1="187.60" x2="1152" y2="187.60"/>
+<text class="tick" x="80" y="191.60" text-anchor="end">11.6</text>
+<line class="grid" x1="92" y1="82.00" x2="1152" y2="82.00"/>
+<text class="tick" x="80" y="86.00" text-anchor="end">14.5</text>
+<line class="axis" x1="92" y1="82" x2="92" y2="610"/>
+<line class="axis" x1="92" y1="610" x2="1152" y2="610"/>
+<text class="label" x="24" y="346.0" text-anchor="middle" transform="rotate(-90 24 346.0)">Time (seconds)</text>
+<rect x="92.00" y="553.85" width="89.80" height="56.15" rx="4" fill="#3366CC"/>
+<text class="value" x="136.90" y="545.85" text-anchor="middle">1.544s</text>
+<text class="tick" x="136.90" y="634.00" text-anchor="end" transform="rotate(-35 136.90 634.00)">cpp-debug</text>
+<rect x="199.80" y="573.53" width="89.80" height="36.47" rx="4" fill="#DC3912"/>
+<text class="value" x="244.70" y="565.53" text-anchor="middle">1.003s</text>
+<text class="tick" x="244.70" y="634.00" text-anchor="end" transform="rotate(-35 244.70 634.00)">cpp-release</text>
+<rect x="307.60" y="519.06" width="89.80" height="90.94" rx="4" fill="#FF9900"/>
+<text class="value" x="352.50" y="511.06" text-anchor="middle">2.501s</text>
+<text class="tick" x="352.50" y="634.00" text-anchor="end" transform="rotate(-35 352.50 634.00)">rust-debug</text>
+<rect x="415.40" y="573.65" width="89.80" height="36.35" rx="4" fill="#109618"/>
+<text class="value" x="460.30" y="565.65" text-anchor="middle">1.000s</text>
+<text class="tick" x="460.30" y="634.00" text-anchor="end" transform="rotate(-35 460.30 634.00)">rust-release</text>
+<rect x="523.20" y="566.50" width="89.80" height="43.50" rx="4" fill="#990099"/>
+<text class="value" x="568.10" y="558.50" text-anchor="middle">1.196s</text>
+<text class="tick" x="568.10" y="634.00" text-anchor="end" transform="rotate(-35 568.10 634.00)">go</text>
+<rect x="631.00" y="82.00" width="89.80" height="528.00" rx="4" fill="#0099C6"/>
+<text class="value" x="675.90" y="74.00" text-anchor="middle">14.523s</text>
+<text class="tick" x="675.90" y="634.00" text-anchor="end" transform="rotate(-35 675.90 634.00)">js</text>
+<rect x="738.80" y="283.12" width="89.80" height="326.88" rx="4" fill="#DD4477"/>
+<text class="value" x="783.70" y="275.12" text-anchor="middle">8.991s</text>
+<text class="tick" x="783.70" y="634.00" text-anchor="end" transform="rotate(-35 783.70 634.00)">java</text>
+<rect x="846.60" y="560.42" width="89.80" height="49.58" rx="4" fill="#66AA00"/>
+<text class="value" x="891.50" y="552.42" text-anchor="middle">1.364s</text>
+<text class="tick" x="891.50" y="634.00" text-anchor="end" transform="rotate(-35 891.50 634.00)">csharp</text>
+<rect x="954.40" y="161.49" width="89.80" height="448.51" rx="4" fill="#B82E2E"/>
+<text class="value" x="999.30" y="153.49" text-anchor="middle">12.337s</text>
+<text class="tick" x="999.30" y="634.00" text-anchor="end" transform="rotate(-35 999.30 634.00)">py</text>
+<rect x="1062.20" y="551.23" width="89.80" height="58.77" rx="4" fill="#316395"/>
+<text class="value" x="1107.10" y="543.23" text-anchor="middle">1.616s</text>
+<text class="tick" x="1107.10" y="634.00" text-anchor="end" transform="rotate(-35 1107.10 634.00)">numpy</text>
+</svg>

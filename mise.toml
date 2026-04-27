@@ -1,0 +1,93 @@
+[tasks."cpp:build-release"]
+description = "Build cpp_impl in Release mode"
+run = "cmake -S cpp_impl -B cpp_impl/build-release -DCMAKE_BUILD_TYPE=Release && cmake --build cpp_impl/build-release"
+
+[tasks."cpp:build-debug"]
+description = "Build cpp_impl in Debug mode"
+run = "cmake -S cpp_impl -B cpp_impl/build-debug -DCMAKE_BUILD_TYPE=Debug && cmake --build cpp_impl/build-debug"
+
+[tasks."cpp:run-release"]
+description = "Build and run cpp_impl in Release mode"
+depends = ["cpp:build-release"]
+run = "./cpp_impl/build-release/cpp_impl"
+
+[tasks."cpp:run-debug"]
+description = "Build and run cpp_impl in Debug mode"
+depends = ["cpp:build-debug"]
+run = "./cpp_impl/build-debug/cpp_impl"
+
+[tasks."rust:build-release"]
+description = "Build rust_impl in release mode"
+run = "cargo build --manifest-path rust_impl/Cargo.toml --release"
+
+[tasks."rust:build-debug"]
+description = "Build rust_impl in debug mode"
+run = "cargo build --manifest-path rust_impl/Cargo.toml"
+
+[tasks."rust:run-release"]
+description = "Build and run rust_impl in release mode"
+depends = ["rust:build-release"]
+run = "cargo run --manifest-path rust_impl/Cargo.toml --release"
+
+[tasks."rust:run-debug"]
+description = "Build and run rust_impl in debug mode"
+depends = ["rust:build-debug"]
+run = "cargo run --manifest-path rust_impl/Cargo.toml"
+
+[tasks."py:run"]
+description = "Run py_impl"
+run = "cd py_impl && uv run python main.py"
+
+[tasks."py:run-optimized"]
+description = "Run py_impl with Python optimizations enabled"
+run = "cd py_impl && uv run python -O main.py"
+
+[tasks."numpy:run"]
+description = "Run numpy_impl"
+run = "cd numpy_impl && uv run python main.py"
+
+[tasks."go:build"]
+description = "Build go_impl in release mode"
+run = "cd go_impl && go build -ldflags='-s -w' -o build/go_impl ."
+
+[tasks."go:run"]
+description = "Build and run go_impl in release mode"
+depends = ["go:build"]
+run = "./go_impl/build/go_impl"
+
+[tasks."js:run"]
+description = "Run js_impl with Node.js"
+run = "cd js_impl && node main.js"
+
+[tasks."java:build"]
+description = "Build java_impl"
+run = "mkdir -p java_impl/build/classes && javac -d java_impl/build/classes java_impl/Main.java"
+
+[tasks."java:run"]
+description = "Build and run java_impl"
+depends = ["java:build"]
+run = "java -cp java_impl/build/classes Main"
+
+[tasks."csharp:build"]
+description = "Build csharp_impl in release mode"
+run = "dotnet build csharp_impl/csharp_impl.csproj -c Release"
+
+[tasks."csharp:run"]
+description = "Build and run csharp_impl in release mode"
+depends = ["csharp:build"]
+run = "dotnet run --project csharp_impl/csharp_impl.csproj -c Release --no-build"
+
+[tasks."bench:run-sequence"]
+description = "Run all benchmark implementations in sequence"
+run = """
+mise run cpp:run-debug
+mise run cpp:run-release
+mise run rust:run-debug
+mise run rust:run-release
+mise run go:run
+mise run py:run
+mise run numpy:run
+mise run js:run
+mise run java:run
+mise run csharp:run
+"""
